@@ -8,10 +8,10 @@ export const Header: React.FC = () => {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-xl font-bold text-gray-900 dark:text-white">
-              TRY OUT 1
+              LATIHAN SOAL PP NO 16 TAHUN 2026
             </h1>
             <p className="text-sm text-gray-600 dark:text-gray-300">
-              Untuk Tes Perangkat Desa 2025
+              Untuk Tes Perangkat Desa 2026
             </p>
           </div>
           
