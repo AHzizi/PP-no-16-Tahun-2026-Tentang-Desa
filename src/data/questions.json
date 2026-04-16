@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "question": "Berdasarkan Pasal 1 angka 8 PP No. 16 Tahun 2026, jangka waktu Rencana Pembangunan Jangka Menengah Desa (RPJM Desa) adalah...",
+    "options": ["5 tahun", "6 tahun", "7 tahun", "8 tahun", "10 tahun"],
+    "correctAnswer": 3,
+    "explanation": "Sesuai Pasal 1 angka 8, RPJM Desa adalah rencana kegiatan Pembangunan Desa untuk jangka waktu 8 (delapan) tahun."
+  },
+  {
+    "id": 2,
+    "question": "Seorang PNS ingin mengabdi di desanya dan terpilih menjadi Perangkat Desa. Berdasarkan PP No. 16 Tahun 2026, status kepegawaiannya adalah...",
+    "options": ["Cuti di luar tanggungan negara", "Dibebastugaskan sementara", "Wajib mengundurkan diri sebagai PNS", "Boleh merangkap jabatan", "Menjadi PNS yang dipekerjakan"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 76 ayat (1) menyatakan bahwa Pegawai Negeri Sipil yang akan diangkat menjadi Perangkat Desa wajib mengundurkan diri sebagai PNS."
+  },
+  {
+    "id": 3,
+    "question": "Manakah pernyataan yang BENAR mengenai Tunjangan Purnatugas bagi Kepala Desa menurut peraturan ini?",
+    "options": ["Diberikan setiap bulan setelah pensiun", "Bersumber dari Dana Desa", "Diberikan satu kali di akhir masa jabatan", "Besarannya ditentukan oleh Pemerintah Pusat", "Hanya diberikan kepada Kepala Desa saja"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 87 dan Pasal 92 menyatakan Tunjangan Purnatugas diberikan 1 (satu) kali di akhir masa jabatan sesuai kemampuan keuangan Desa dari APB Desa selain Dana Desa."
+  },
+  {
+    "id": 4,
+    "question": "Dana Konservasi dan Dana Rehabilitasi yang diatur dalam PP ini bersumber dari...",
+    "options": ["Alokasi Dana Desa (ADD)", "Pajak Bumi dan Bangunan", "Dana bagi hasil sumber daya alam kehutanan provinsi", "Swadaya masyarakat", "Bantuan internasional"],
+    "correctAnswer": 2,
+    "explanation": "Berdasarkan Pasal 136, Dana Konservasi dan Dana Rehabilitasi bersumber dari dana bagi hasil sumber daya alam kehutanan bagian provinsi."
+  },
+  {
+    "id": 5,
+    "question": "Dalam hal pemilihan Kepala Desa hanya terdapat 1 (satu) calon, maka pemilihan tetap dilaksanakan dengan...",
+    "options": ["Aklamasi", "Penunjukan langsung oleh Bupati", "Musyawarah mufakat di Musdes", "Menggunakan surat suara", "Menunda pemilihan selama 2 tahun"],
+    "correctAnswer": 3,
+    "explanation": "Pasal 46 ayat (2) menjelaskan bahwa pemilihan 1 (satu) calon dilaksanakan menggunakan surat suara."
+  },
+  {
+    "id": 6,
+    "question": "Jumlah anggota Badan Permusyawaratan Desa (BPD) menurut PP No. 16 Tahun 2026 adalah berjumlah gasal dengan rentang...",
+    "options": ["3 sampai 7 orang", "5 sampai 9 orang", "7 sampai 11 orang", "9 sampai 15 orang", "Bebas sesuai luas wilayah"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 79 ayat (1) menyebutkan jumlah anggota BPD berjumlah gasal paling sedikit 5 orang dan paling banyak 9 orang."
+  },
+  {
+    "id": 7,
+    "question": "Pembentukan panitia pemilihan Kepala Desa oleh BPD ditetapkan dalam jangka waktu...",
+    "options": ["5 Hari setelah pemberitahuan akhir masa jabatan", "10 Hari setelah pemberitahuan akhir masa jabatan", "15 Hari setelah pemberitahuan akhir masa jabatan", "30 Hari setelah pemberitahuan akhir masa jabatan", "60 Hari sebelum jabatan berakhir"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 39 huruf b menyatakan pembentukan panitia pemilihan ditetapkan dalam jangka waktu 10 Hari setelah pemberitahuan akhir masa jabatan."
+  },
+  {
+    "id": 8,
+    "question": "Sesuai Pasal 109, pemerintah kabupaten/kota wajib mengalokasikan bagian dari hasil pajak dan retribusi daerah kepada Desa paling sedikit...",
+    "options": ["5%", "10%", "15%", "20%", "25%"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 109 ayat (1) menyatakan alokasi paling sedikit 10% dari realisasi penerimaan hasil pajak dan retribusi daerah kabupaten/kota."
+  },
+  {
+    "id": 9,
+    "question": "Laporan pertanggungjawaban realisasi APB Desa disampaikan kepada Bupati/Wali Kota paling lambat...",
+    "options": ["1 bulan setelah akhir tahun anggaran", "2 bulan setelah akhir tahun anggaran", "3 bulan setelah akhir tahun anggaran", "6 bulan setelah akhir tahun anggaran", "Akhir tahun berjalan"],
+    "correctAnswer": 2,
+    "explanation": "Berdasarkan Pasal 127 ayat (2), laporan tersebut disampaikan paling lambat 3 bulan setelah akhir tahun anggaran berkenaan."
+  },
+  {
+    "id": 10,
+    "question": "Desa Persiapan dapat ditingkatkan statusnya menjadi Desa dalam jangka waktu paling lama...",
+    "options": ["1 tahun", "2 tahun", "3 tahun", "4 tahun", "5 tahun"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 15 ayat (1) menyatakan Desa persiapan dapat ditingkatkan statusnya menjadi Desa dalam jangka waktu paling lama 3 tahun."
+  },
+  {
+    "id": 11,
+    "question": "Siapa yang berwenang memberikan pengakuan dan perlindungan terhadap Masyarakat Hukum Adat di wilayah desa?",
+    "options": ["Menteri Dalam Negeri", "Gubernur", "Bupati/Wali Kota", "Kepala Desa", "Ketua BPD"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 29 ayat (2) menyebutkan Kepala daerah kabupaten/kota memberikan pengakuan dan perlindungan terhadap keberadaan Masyarakat Hukum Adat."
+  },
+  {
+    "id": 12,
+    "question": "RKP Desa merupakan penjabaran dari RPJM Desa untuk jangka waktu...",
+    "options": ["1 tahun", "2 tahun", "3 tahun", "4 tahun", "8 tahun"],
+    "correctAnswer": 0,
+    "explanation": "Sesuai Pasal 1 angka 9, RKP Desa adalah penjabaran dari RPJM Desa untuk jangka waktu 1 tahun."
+  },
+  {
+    "id": 13,
+    "question": "Manakah yang merupakan unsur staf pendukung tugas Kepala Desa dalam sekretariat Desa?",
+    "options": ["Pelaksana Kewilayahan", "Perangkat Desa", "Lembaga Kemasyarakatan Desa", "Kader Pemberdayaan", "BPD"],
+    "correctAnswer": 1,
+    "explanation": "Perangkat Desa terdiri atas sekretariat desa (unsur staf), pelaksana teknis, dan unsur kewilayahan."
+  },
+  {
+    "id": 14,
+    "question": "Penyampaian informasi laporan penyelenggaraan Pemerintahan Desa kepada masyarakat dilakukan melalui media berikut, KECUALI...",
+    "options": ["Papan informasi publik", "Media digital resmi", "Forum Musyawarah Desa", "Dokumen cetak/elektronik", "Pengumuman di televisi nasional"],
+    "correctAnswer": 4,
+    "explanation": "Pasal 129 ayat (6) mencantumkan papan informasi, forum Musdes, media digital desa, dan dokumen cetak, bukan TV nasional."
+  },
+  {
+    "id": 15,
+    "question": "Aset Desa yang telah diambil alih oleh Pemerintah Daerah kabupaten/kota harus...",
+    "options": ["Dimiliki permanen oleh daerah", "Dijual untuk pendapatan daerah", "Dikembalikan kepada Desa kecuali untuk fasilitas umum", "Diberikan kepada pihak ketiga", "Dihapuskan dari daftar aset"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 131 ayat (4) menyatakan kekayaan milik Desa yang diambil alih dikembalikan kepada Desa kecuali yang sudah digunakan untuk fasilitas umum."
+  },
+  {
+    "id": 16,
+    "question": "Analisis HOTS: Jika sebuah desa mengalami pemekaran, bagaimana nasib Aset Desa induk yang berada di wilayah Desa baru?",
+    "options": ["Tetap milik Desa induk", "Menjadi milik Pemerintah Kabupaten", "Diserahkan menjadi milik Desa baru", "Dibagi dua secara luas wilayah", "Dijual dan hasilnya dibagi"],
+    "correctAnswer": 2,
+    "explanation": "Dalam prinsip penataan desa, aset yang berada di wilayah desa baru hasil pemekaran umumnya diserahkan untuk mendukung kemandirian desa baru tersebut."
+  },
+  {
+    "id": 17,
+    "question": "Pembinaan dan pengawasan penyelenggaraan Pemerintahan Desa secara umum dilakukan oleh...",
+    "options": ["DPRD", "Camat atau sebutan lain", "Kepala Kepolisian Resor", "Lembaga Swadaya Masyarakat", "Hanya oleh BPD"],
+    "correctAnswer": 1,
+    "explanation": "Sesuai ketentuan penutup PP, camat diberikan wewenang pembinaan dan pengawasan tugas desa."
+  },
+  {
+    "id": 18,
+    "question": "Dana Desa merupakan bagian dari...",
+    "options": ["Pendapatan Asli Daerah", "Transfer ke Daerah", "Dana Hibah Luar Negeri", "Retribusi Daerah", "Pinjaman Daerah"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 11 mendefinisikan Dana Desa sebagai bagian dari transfer ke daerah yang diperuntukkan bagi Desa."
+  },
+  {
+    "id": 19,
+    "question": "Musyawarah Desa (Musdes) diselenggarakan oleh...",
+    "options": ["Kepala Desa", "Camat", "BPD", "LKD", "Bupati"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 31 menyatakan Musyawarah Desa diselenggarakan oleh BPD untuk menyepakati hal strategis."
+  },
+  {
+    "id": 20,
+    "question": "Berikut adalah sumber pendapatan asli Desa, KECUALI...",
+    "options": ["Hasil usaha", "Hasil aset", "Swadaya dan partisipasi", "Dana Desa", "Gotong royong"],
+    "correctAnswer": 3,
+    "explanation": "Dana Desa (pilihan D) adalah pendapatan dari transfer pusat, bukan Pendapatan Asli Desa (PADesa)."
+  },
+  {
+    "id": 21,
+    "question": "Masa jabatan Kepala Desa berdasarkan perubahan UU Desa yang dirujuk PP ini adalah...",
+    "options": ["5 tahun", "6 tahun", "8 tahun", "9 tahun", "10 tahun"],
+    "correctAnswer": 2,
+    "explanation": "UU No. 3 Tahun 2024 yang menjadi dasar PP ini mengubah masa jabatan Kepala Desa menjadi 8 tahun."
+  },
+  {
+    "id": 22,
+    "question": "Evaluasi Rancangan Peraturan Desa tentang APB Desa dilakukan oleh...",
+    "options": ["Gubernur", "Bupati/Wali Kota", "BPD", "Kepala Desa", "Menteri Keuangan"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 124 ayat (2) menyatakan Bupati/Wali Kota melakukan evaluasi atas rancangan Peraturan Desa mengenai APB Desa."
+  },
+  {
+    "id": 23,
+    "question": "Pemerintah dapat memprakarsai pembentukan Desa di kawasan yang bersifat...",
+    "options": ["Terpencil saja", "Sangat tertinggal", "Khusus dan strategis nasional", "Kumuh perkotaan", "Rawan bencana"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 3 ayat (1) menyebutkan Pemerintah memprakarsai pembentukan Desa di kawasan khusus dan strategis bagi kepentingan nasional."
+  },
+  {
+    "id": 24,
+    "question": "Alokasi Dana Desa (ADD) bersumber dari...",
+    "options": ["Dana Alokasi Umum (DAU) dan Dana Bagi Hasil (DBH)", "Dana Alokasi Khusus", "Pajak Kendaraan Bermotor", "Cukai Rokok", "Dana Insentif Daerah"],
+    "correctAnswer": 0,
+    "explanation": "Pasal 1 angka 12 menyatakan ADD bersumber dari DAU dan DBH yang diterima kabupaten/kota."
+  },
+  {
+    "id": 25,
+    "question": "Analisis HOTS: Apa yang terjadi jika Desa Persiapan dalam waktu 3 tahun tidak layak menjadi Desa?",
+    "options": ["Diberikan tambahan waktu 1 tahun", "Statusnya tetap desa persiapan", "Dihapus dan wilayahnya kembali ke desa induk", "Diambil alih oleh Pemerintah Pusat", "Dijadikan Kelurahan"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 18 ayat (1) menyatakan jika tidak layak, Desa persiapan dihapus dan wilayahnya kembali ke Desa induk."
+  },
+  {
+    "id": 26,
+    "question": "Siapa yang melantik calon Kepala Desa terpilih?",
+    "options": ["Ketua Panitia Pemilihan", "Ketua BPD", "Bupati/Wali Kota", "Gubernur", "Menteri Dalam Negeri"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 42 ayat (4) menyatakan Bupati/Wali Kota atau pejabat yang ditunjuk melantik calon Kepala Desa terpilih."
+  },
+  {
+    "id": 27,
+    "question": "Pendapatan Desa yang bersumber dari bantuan perusahaan yang berlokasi di Desa masuk dalam kategori...",
+    "options": ["Pendapatan Asli Desa", "Dana Desa", "Lain-lain Pendapatan Desa yang sah", "Alokasi Dana Desa", "Bagi hasil pajak"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 118 menyebutkan bantuan perusahaan masuk dalam Lain-lain pendapatan Desa yang sah."
+  },
+  {
+    "id": 28,
+    "question": "BLU yang dimaksud dalam PP ini mengelola dana di bidang...",
+    "options": ["Pendidikan", "Kesehatan", "Lingkungan hidup dan/atau kehutanan", "Transportasi perdesaan", "Usaha Kecil Menengah"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 36 menyebutkan BLU mengelola dana lingkungan hidup dan/atau kehutanan."
+  },
+  {
+    "id": 29,
+    "question": "Musyawarah Desa untuk membahas rencana pemekaran Desa diselenggarakan oleh...",
+    "options": ["Kepala Desa Induk", "BPD Induk", "Panitia Kabupaten", "Camat", "Tokoh Masyarakat"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 9 ayat (1) menyatakan rencana pemekaran dibahas oleh BPD induk dalam Musyawarah Desa."
+  },
+  {
+    "id": 30,
+    "question": "Analisis HOTS: Dalam penyusunan RKP Desa, Pemerintah Desa harus menyesuaikan dengan...",
+    "options": ["Keinginan pribadi Kepala Desa", "Hanya usulan dari Ketua RT", "Pagu indikatif Desa dan rencana kegiatan Pemerintah/Pemda", "Anggaran tahun sebelumnya saja", "Visi misi calon Kades terpilih periode berikutnya"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 146 ayat (3) mewajibkan penyusunan RKP Desa sesuai informasi pagu indikatif dan rencana kegiatan Pemerintah/Pemda."
+  },
+  {
+    "id": 31,
+    "question": "Penghasilan tetap Kepala Desa, sekretaris Desa, dan Perangkat Desa lainnya ditetapkan oleh...",
+    "options": ["Menteri Keuangan", "Menteri Dalam Negeri", "Bupati/Wali Kota", "BPD melalui Musdes", "Gubernur"],
+    "correctAnswer": 2,
+    "explanation": "Besaran penghasilan tetap diatur dan ditetapkan oleh Bupati/Wali Kota melalui Peraturan Bupati/Wali Kota."
+  },
+  {
+    "id": 32,
+    "question": "Lembaga yang menjadi wadah partisipasi masyarakat sebagai mitra Pemerintah Desa adalah...",
+    "options": ["BPD", "LKD", "LAD", "BLU", "SID"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 23 menjelaskan LKD (Lembaga Kemasyarakatan Desa) sebagai wadah partisipasi masyarakat mitra Pemerintah Desa."
+  },
+  {
+    "id": 33,
+    "question": "Peraturan Kepala Desa merupakan peraturan pelaksanaan dari...",
+    "options": ["Undang-Undang", "Peraturan Pemerintah", "Peraturan Daerah", "Peraturan Desa", "Surat Keputusan Camat"],
+    "correctAnswer": 3,
+    "explanation": "Pasal 103 menyatakan Peraturan Kepala Desa merupakan peraturan pelaksanaan Peraturan Desa."
+  },
+  {
+    "id": 34,
+    "question": "Sistem Informasi Desa (SID) dikelola oleh...",
+    "options": ["Pemerintah Kabupaten", "Pemerintah Desa", "Pihak Ketiga/Vendor", "Hanya oleh Sekretaris Desa", "BPD"],
+    "correctAnswer": 1,
+    "explanation": "Sesuai Pasal 1 angka 25, SID merupakan kebijakan tata kelola data Desa yang dikelola oleh Pemerintah Desa."
+  },
+  {
+    "id": 35,
+    "question": "Analisis HOTS: Manakah urutan yang benar dalam pembentukan Desa melalui pemekaran?",
+    "options": ["Desa Induk -> Desa Persiapan -> Desa Baru", "Desa Induk -> Desa Baru -> Desa Persiapan", "Desa Persiapan -> Desa Induk -> Desa Baru", "Langsung menjadi Desa Baru", "Berdasarkan SK Camat"],
+    "correctAnswer": 0,
+    "explanation": "Prosesnya dimulai dari usulan di Desa Induk, ditetapkan menjadi Desa Persiapan selama maksimal 3 tahun, baru kemudian ditingkatkan menjadi Desa definitif."
+  },
+  {
+    "id": 36,
+    "question": "Pemberitahuan BPD kepada Kepala Desa tentang akhir masa jabatan disampaikan...",
+    "options": ["1 bulan sebelum berakhir", "3 bulan sebelum berakhir", "6 bulan sebelum berakhir", "9 bulan sebelum berakhir", "1 tahun sebelum berakhir"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 39 huruf a menyatakan pemberitahuan disampaikan 6 (enam) bulan sebelum berakhir masa jabatan."
+  },
+  {
+    "id": 37,
+    "question": "Rekening tempat menyimpan uang Pemerintahan Desa yang menampung seluruh penerimaan Desa disebut...",
+    "options": ["RKUN", "RKUD", "RKD", "Rekening Pribadi Bendahara", "Rekening Kas Umum"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 15 menjelaskan RKD (Rekening Kas Desa) sebagai tempat menyimpan uang Pemerintahan Desa."
+  },
+  {
+    "id": 38,
+    "question": "Kegiatan penentuan titik-titik koordinat batas Desa disebut...",
+    "options": ["Pemetaan wilayah", "Sensus batas", "Penegasan Batas Desa", "Zonasi perdesaan", "Sertifikasi tanah desa"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 27 mendefinisikan Penegasan Batas Desa sebagai kegiatan penentuan titik-titik koordinat batas Desa."
+  },
+  {
+    "id": 39,
+    "question": "Analisis HOTS: Siapa yang menandatangani Peraturan Desa?",
+    "options": ["Hanya Kepala Desa", "Hanya Ketua BPD", "Kepala Desa setelah disepakati bersama BPD", "Camat", "Bupati"],
+    "correctAnswer": 2,
+    "explanation": "Peraturan Desa ditetapkan oleh Kepala Desa setelah dibahas dan disepakati bersama BPD."
+  },
+  {
+    "id": 40,
+    "question": "Pembangunan Kawasan Perdesaan merupakan perpaduan pembangunan...",
+    "options": ["Antarprovinsi", "Antarkabupaten", "Antardesa dalam 1 kabupaten/kota", "Antarnegara", "Antarkecamatan saja"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 34 menyatakan Pembangunan Kawasan Perdesaan adalah perpaduan pembangunan antardesa dalam 1 kabupaten/kota."
+  },
+  {
+    "id": 41,
+    "question": "Besaran penghasilan tetap Kepala Desa paling sedikit setara...",
+    "options": ["100% Gaji PNS Gol II/a", "110% Gaji PNS Gol II/a", "120% Gaji PNS Gol II/a", "150% Gaji PNS Gol II/a", "Gaji Minimum Regional"],
+    "correctAnswer": 2,
+    "explanation": "Berdasarkan Pasal 89 ayat (2) huruf a, penghasilan tetap Kepala Desa paling sedikit setara 120% gaji pokok PNS golongan ruang II/a."
+  },
+  {
+    "id": 42,
+    "question": "Jika terjadi kebijakan penundaan pemilihan Kepala Desa, maka Bupati mengangkat...",
+    "options": ["Sekretaris Desa menjadi Plt", "Ketua BPD menjadi Pj", "Penjabat (Pj) Kepala Desa", "Camat menjadi Kepala Desa", "Tetap membiarkan jabatan kosong"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 62 ayat (1) menyatakan Bupati/Wali Kota mengangkat penjabat Kepala Desa jika terjadi penundaan pemilihan."
+  },
+  {
+    "id": 43,
+    "question": "Besaran ADD yang dialokasikan Pemkab paling sedikit sebesar...",
+    "options": ["5% dari dana perimbangan", "10% dari dana perimbangan setelah dikurangi DAK", "15% dari PAD", "20% dari total APBD", "10% dari Dana Desa"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 115 menyatakan ADD paling sedikit 10% dari dana perimbangan yang diterima kabupaten/kota dikurangi DAK."
+  },
+  {
+    "id": 44,
+    "question": "Kader Pemberdayaan Masyarakat Desa ditetapkan dengan...",
+    "options": ["Peraturan Desa", "Keputusan BPD", "Surat Keputusan Kepala Desa", "SK Camat", "Sertifikat Pelatihan"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 161 ayat (2) menyatakan kader tersebut ditetapkan dengan Surat Keputusan Kepala Desa."
+  },
+  {
+    "id": 45,
+    "question": "Analisis HOTS: Manakah hal yang TIDAK dapat disepakati dalam Musyawarah Desa?",
+    "options": ["Penataan Desa", "Rencana investasi Desa", "Pembentukan BUM Desa", "Pemilihan Ketua BPD secara langsung oleh rakyat", "Kejadian luar biasa"],
+    "correctAnswer": 3,
+    "explanation": "Pemilihan anggota BPD dilakukan melalui pengisian anggota, sedangkan pimpinan BPD dipilih dari dan oleh anggota BPD sendiri, bukan melalui Musdes strategis."
+  },
+  {
+    "id": 46,
+    "question": "Ketentuan mengenai Dana Konservasi diatur untuk mendukung kegiatan...",
+    "options": ["Pembangunan mal di desa", "Konservasi sumber daya alam hayati dan ekosistemnya", "Perluasan lahan sawit", "Pembangunan pabrik semen", "Normalisasi sungai beton"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 19 menjelaskan Dana Konservasi untuk pemanfaatan sumber daya alam secara bijaksana dan berkesinambungan."
+  },
+  {
+    "id": 47,
+    "question": "Pelaksana kewilayahan di desa (seperti Kepala Dusun) jumlahnya ditentukan berdasarkan...",
+    "options": ["Jumlah penduduk saja", "Kemauan Kepala Desa", "Proporsional kebutuhan dan kemampuan keuangan desa", "Minimal 5 orang", "Luas wilayah dalam kilometer"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 71 ayat (2) menyatakan jumlah pelaksana kewilayahan ditentukan secara proporsional antara kebutuhan dan kemampuan keuangan."
+  },
+  {
+    "id": 48,
+    "question": "BPD mempunyai hak untuk...",
+    "options": ["Menetapkan APB Desa secara sepihak", "Mengawasi penyelenggaraan Pemerintahan Desa", "Melantik Kepala Desa", "Memberhentikan Perangkat Desa tanpa prosedur", "Mengelola Dana Desa secara langsung"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 83 ayat (1) huruf a menyatakan BPD berhak mengawasi dan meminta keterangan tentang penyelenggaraan Pemerintahan Desa."
+  },
+  {
+    "id": 49,
+    "question": "Dana Desa dapat digunakan untuk hal berikut, KECUALI...",
+    "options": ["Penyelenggaraan pemerintahan", "Pembangunan desa", "Pemberdayaan masyarakat", "Pembayaran Tunjangan Purnatugas", "Kemasyarakatan"],
+    "correctAnswer": 3,
+    "explanation": "Pasal 87 dan 92 secara tegas menyebutkan Tunjangan Purnatugas bersumber dari APB Desa SELAIN Dana Desa."
+  },
+  {
+    "id": 50,
+    "question": "Analisis HOTS: Apa fungsi memori serah terima jabatan yang dilaporkan Kepala Desa?",
+    "options": ["Sebagai syarat pencairan gaji terakhir", "Melaporkan pelaksanaan rencana penyelenggaraan Pemerintahan Desa", "Sebagai kenang-kenangan", "Untuk audit kepolisian", "Menghapus tanggung jawab hukum"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 54 ayat (4) menyatakan memori serah terima jabatan berisi laporan atas rencana penyelenggaraan pemerintahan desa."
+  },
+  {
+    "id": 51,
+    "question": "Siapa yang berwenang mengevaluasi Rancangan Peraturan Desa mengenai APB Desa jika didelegasikan oleh Bupati?",
+    "options": ["Sekretaris Daerah", "Camat", "Kepala Dinas PMD", "Inspektorat", "BPD"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 124 ayat (3) menyatakan Bupati dapat mendelegasikan evaluasi Rancangan Peraturan Desa mengenai APB Desa kepada camat."
+  },
+  {
+    "id": 52,
+    "question": "Peningkatan kapasitas kelembagaan Desa dapat dilakukan melalui...",
+    "options": ["Tatap muka saja", "Dalam jaringan (online) saja", "Tatap muka dan/atau dalam jaringan", "Hanya studi banding ke luar negeri", "Hanya melalui membaca buku"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 97 menyatakan peningkatan kapasitas dapat dilakukan secara tatap muka dan/atau dalam jaringan."
+  },
+  {
+    "id": 53,
+    "question": "Dana Alokasi Umum (DAU) yang dikurangi untuk Desa meliputi hal-hal berikut, KECUALI...",
+    "options": ["Penggajian PPPK daerah", "Pembangunan sarana di kelurahan", "Pemberdayaan masyarakat di kelurahan", "Pembangunan jalan tol nasional", "Dukungan urusan layanan umum"],
+    "correctAnswer": 3,
+    "explanation": "Pasal 107 ayat (3) mencantumkan penggajian PPPK dan dukungan kelurahan sebagai pengurang DAU, bukan jalan tol nasional."
+  },
+  {
+    "id": 54,
+    "question": "Dalam pengelolaan Aset Desa, kegiatan pemindahtanganan aset dilakukan setelah mendapatkan...",
+    "options": ["Izin dari Camat", "Persetujuan BPD melalui Musyawarah Desa", "Rekomendasi Kepolisian", "Surat Keputusan Menteri", "Izin tertulis dari seluruh warga"],
+    "correctAnswer": 1,
+    "explanation": "Pemindahtanganan aset strategis desa harus melalui kesepakatan dalam Musyawarah Desa."
+  },
+  {
+    "id": 55,
+    "question": "Analisis HOTS: Mengapa Perangkat Desa yang berstatus PNS wajib mengundurkan diri menurut PP ini?",
+    "options": ["Agar tidak dobel gaji", "Karena tugas perangkat desa bersifat penuh waktu di desa", "Menghindari konflik kepentingan", "Semua jawaban benar", "Memperluas kesempatan kerja warga desa"],
+    "correctAnswer": 3,
+    "explanation": "Kewajiban mengundurkan diri bagi PNS yang menjadi perangkat desa bertujuan untuk profesionalisme, fokus tugas, dan menghindari beban anggaran ganda serta konflik regulasi."
+  },
+  {
+    "id": 56,
+    "question": "Indeks Pembangunan Kawasan Perdesaan ditetapkan oleh...",
+    "options": ["Menteri Keuangan", "Menteri Dalam Negeri/Menteri yang menyelenggarakan suburusan Pemerintahan Desa", "Bupati", "Gubernur", "Kepala BPS"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 157 ayat (2) menyatakan indeks tersebut ditetapkan oleh menteri yang menyelenggarakan suburusan Pemerintahan Desa."
+  },
+  {
+    "id": 57,
+    "question": "Musyawarah Desa diselenggarakan paling lama... sejak Kepala Desa berhenti untuk memilih Kades Antarwaktu.",
+    "options": ["1 bulan", "3 bulan", "6 bulan", "9 bulan", "12 bulan"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 45 ayat (2) menyatakan Musyawarah Desa diselenggarakan paling lama 6 (enam) bulan terhitung sejak Kepala Desa berhenti."
+  },
+  {
+    "id": 58,
+    "question": "Aset Desa dapat berasal dari...",
+    "options": ["Kekayaan asli Desa", "Dibeli dari APB Desa", "Perolehan hak lainnya yang sah", "Hibah", "Semua jawaban benar"],
+    "correctAnswer": 4,
+    "explanation": "Pasal 1 angka 16 menyebutkan aset berasal dari kekayaan asli, beban APB Desa, atau perolehan lain yang sah."
+  },
+  {
+    "id": 59,
+    "question": "Sarana dan prasarana minimal yang harus dimiliki Pemerintah Desa meliputi...",
+    "options": ["Kantor Desa dan Balai Desa", "Pasar dan Terminal", "Stadion dan Kolam Renang", "Puskesmas dan Sekolah", "Gedung Serbaguna dan Bioskop"],
+    "correctAnswer": 0,
+    "explanation": "Pasal 180 ayat (2) menyebutkan sarana prasarana meliputi kantor Desa, balai Desa, dan prasarana pendukung lainnya."
+  },
+  {
+    "id": 60,
+    "question": "Analisis HOTS: Bagaimana tata cara pemilihan Kepala Desa jika calon meninggal dunia sebelum pencetakan surat suara pada pemilihan 1 calon?",
+    "options": ["Pemilihan dibatalkan", "Ditunda sampai ada calon baru", "Tetap dilanjutkan dengan calon yang ada", "Panitia melakukan penjaringan ulang", "Bupati langsung menunjuk Pj"],
+    "correctAnswer": 3,
+    "explanation": "Jika calon meninggal/mengundurkan diri sebelum cetak suara dalam kondisi calon tunggal, biasanya dilakukan penjaringan ulang calon atau mekanisme penundaan sesuai regulasi teknis di pasal terkait pemilihan."
+  },
+  {
+    "id": 61,
+    "question": "Besaran penghasilan tetap Sekretaris Desa paling sedikit setara...",
+    "options": ["100% Gaji PNS Gol II/a", "110% Gaji PNS Gol II/a", "120% Gaji PNS Gol II/a", "Gaji Minimum Kabupaten", "80% Gaji Kepala Desa"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 89 ayat (2) huruf b menyatakan penghasilan tetap Sekretaris Desa paling sedikit setara 110% gaji pokok PNS golongan ruang II/a."
+  },
+  {
+    "id": 62,
+    "question": "Pemberdayaan Masyarakat Desa bertujuan untuk...",
+    "options": ["Menjadikan masyarakat objek pembangunan", "Meningkatkan ketergantungan pada bantuan", "Menguatkan masyarakat sebagai subjek pembangunan yang mandiri", "Hanya membagikan bantuan tunai", "Mengganti adat istiadat setempat"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 30 mendefinisikan pemberdayaan sebagai upaya menguatkan masyarakat sebagai subjek pembangunan yang mandiri."
+  },
+  {
+    "id": 63,
+    "question": "Keputusan Bupati mengenai pengesahan dan pengangkatan Kepala Desa diterbitkan paling lambat...",
+    "options": ["10 Hari setelah menerima laporan panitia", "15 Hari setelah menerima laporan panitia", "30 Hari setelah menerima laporan panitia", "60 Hari setelah menerima laporan panitia", "90 Hari setelah menerima laporan panitia"],
+    "correctAnswer": 2,
+    "explanation": "Bupati menerbitkan keputusan pengesahan paling lambat 30 hari sejak diterimanya laporan dari BPD/Panitia."
+  },
+  {
+    "id": 64,
+    "question": "Siapa yang menetapkan daftar kewenangan desa berdasarkan hak asal usul dan kewenangan lokal berskala desa?",
+    "options": ["Kepala Desa", "Ketua BPD", "Bupati/Wali Kota", "Gubernur", "Mendagri"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 34 ayat (2) menyatakan Bupati/Wali Kota menetapkan Peraturan Bupati/Wali Kota mengenai daftar kewenangan tersebut."
+  },
+  {
+    "id": 65,
+    "question": "Analisis HOTS: Apa yang membedakan Lembaga Kemasyarakatan Desa (LKD) dengan Lembaga Adat Desa (LAD)?",
+    "options": ["LKD dibentuk pemerintah, LAD dibentuk masyarakat", "LKD wadah partisipasi mitra pemerintah, LAD menyelenggarakan fungsi adat istiadat", "LKD digaji APBN, LAD tidak", "LKD hanya di desa, LAD hanya di desa adat", "Tidak ada perbedaan"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 23 dan 24 membedakan LKD sebagai mitra partisipasi pembangunan, sementara LAD fokus pada fungsi adat istiadat desa."
+  },
+  {
+    "id": 66,
+    "question": "Ketentuan mengenai 'Hari' dalam PP No. 16 Tahun 2026 berarti...",
+    "options": ["Hari Kalender", "Hari Kerja", "Hari Libur", "Hari Raya", "Hari Pasar"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 17 menyatakan 'Hari adalah hari kerja'."
+  },
+  {
+    "id": 67,
+    "question": "Struktur organisasi Pemerintah Desa yang diwadahi dalam sekretariat Desa dipimpin oleh...",
+    "options": ["Kepala Desa", "Ketua BPD", "Sekretaris Desa", "Kepala Urusan", "Kepala Seksi"],
+    "correctAnswer": 2,
+    "explanation": "Sekretariat Desa dipimpin oleh Sekretaris Desa yang membantu Kepala Desa dalam kebijakan dan koordinasi."
+  },
+  {
+    "id": 68,
+    "question": "Pembangunan sarana dan prasarana di kelurahan merupakan salah satu pengurang dari...",
+    "options": ["Dana Desa", "PADesa", "Dana Alokasi Umum (DAU) kabupaten/kota", "Retribusi Daerah", "Pinjaman Luar Negeri"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 107 ayat (3) menyebutkan pembangunan di kelurahan mengurangi pagu DAU yang digunakan untuk perhitungan ADD."
+  },
+  {
+    "id": 69,
+    "question": "Dana Rehabilitasi bertujuan untuk...",
+    "options": ["Membangun gedung kantor", "Memulihkan fungsi hutan dan lahan", "Memberi modal BUMDes", "Menggaji perangkat desa", "Membangun jalan aspal"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 20 menjelaskan Dana Rehabilitasi untuk memulihkan dan meningkatkan fungsi hutan dan lahan."
+  },
+  {
+    "id": 70,
+    "question": "Analisis HOTS: Jika dalam pemilihan kepala desa terdapat perolehan suara yang sama, bagaimana pemenang ditentukan menurut aturan umum?",
+    "options": ["Dilakukan pemilihan ulang total", "Ditetapkan berdasarkan wilayah perolehan suara yang lebih luas", "Ditetapkan berdasarkan tingkat pendidikan tertinggi", "Diundi oleh panitia", "Ditentukan oleh suara BPD"],
+    "correctAnswer": 1,
+    "explanation": "Dalam regulasi pemilihan, jika suara sama, pemenang ditentukan berdasarkan sebaran wilayah perolehan suara yang lebih luas atau kriteria lain yang diatur dalam Perda."
+  },
+  {
+    "id": 71,
+    "question": "Menteri yang menerbitkan keputusan persetujuan pembentukan Desa atas prakarsa Pemerintah adalah...",
+    "options": ["Menteri Keuangan", "Menteri Dalam Negeri", "Menteri Desa PDTT", "Menteri Pertahanan", "Menteri Sekretaris Negara"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 5 ayat (3) menyatakan menteri yang menyelenggarakan urusan pemerintahan di bidang dalam negeri (Mendagri) menerbitkan keputusan tersebut."
+  },
+  {
+    "id": 72,
+    "question": "Prakarsa pembentukan Desa oleh Pemerintah Pusat ditujukan untuk kawasan yang bersifat...",
+    "options": ["Perbatasan negara saja", "Sentra industri nasional", "Khusus dan strategis nasional", "Cagar budaya dunia", "Kawasan rawan konflik"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 3 ayat (1) menegaskan pembentukan oleh pemerintah untuk kawasan khusus dan strategis bagi kepentingan nasional."
+  },
+  {
+    "id": 73,
+    "question": "Dalam penataan desa, pemekaran desa dari 1 desa menjadi 2 atau lebih disebut...",
+    "options": ["Likuidasi", "Pemekaran", "Penggabungan", "Amalgamasi", "Redistribusi"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 4 huruf a menyebutkan salah satu bentuk pembentukan desa adalah pemekaran."
+  },
+  {
+    "id": 74,
+    "question": "Penyaluran ADD dari RKUD ke RKD dilakukan secara...",
+    "options": ["Tunai", "Cek", "Pemindahbukuan", "Wesel pos", "Barter aset"],
+    "correctAnswer": 2,
+    "explanation": "Mekanisme transfer dana pemerintah dilakukan melalui sistem pemindahbukuan antar rekening bank resmi."
+  },
+  {
+    "id": 75,
+    "question": "Analisis HOTS: Manakah pernyataan yang paling tepat mengenai perubahan status Desa menjadi Desa Adat?",
+    "options": ["Bisa dilakukan kapan saja tanpa syarat", "Wajib disetujui oleh Gubernur", "Harus memperhatikan pengakuan Masyarakat Hukum Adat", "Hanya boleh di wilayah Papua dan Aceh", "Menghapus kewenangan desa dari pemerintah pusat"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 29 ayat (2) menyatakan perubahan status harus didahului dengan pengakuan dan perlindungan terhadap keberadaan Masyarakat Hukum Adat."
+  },
+  {
+    "id": 76,
+    "question": "Pembinaan Kemasyarakatan Desa berlandaskan pada nilai-nilai...",
+    "options": ["Liberalisme", "Pancasila", "Kapitalisme", "Sosialisme", "Feodalisme"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 33 menyatakan pembinaan kemasyarakatan berlandaskan nilai-nilai Pancasila."
+  },
+  {
+    "id": 77,
+    "question": "Kepala Desa yang telah berakhir masa jabatannya diberikan penghargaan berupa...",
+    "options": ["Pensiun bulanan", "Tunjangan Purnatugas", "Rumah dinas permanen", "Mobil dinas gratis", "Lahan bengkok selamanya"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 18 menyebutkan Tunjangan Purnatugas sebagai penghargaan kepada Kepala Desa dan Perangkat yang berakhir masa jabatannya."
+  },
+  {
+    "id": 78,
+    "question": "Evaluasi tingkat perkembangan Pemerintahan Desa menjadi dasar bagi Pemkab untuk...",
+    "options": ["Membubarkan desa", "Memprakarsai pembentukan desa", "Menaikkan pajak desa", "Memberhentikan kepala desa", "Menjual aset desa"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 6 ayat (1) menyatakan Pemkab memprakarsai pembentukan desa berdasarkan hasil evaluasi tingkat perkembangan desa."
+  },
+  {
+    "id": 79,
+    "question": "Dalam pemilihan 1 calon, jika perolehan suara 'Setuju' lebih sedikit dari suara 'Tidak Setuju', maka...",
+    "options": ["Calon tetap dilantik", "Pemilihan diulang dengan calon yang sama", "Dilakukan penjaringan ulang calon baru", "Bupati menunjuk langsung kades tersebut", "Desa dibubarkan"],
+    "correctAnswer": 2,
+    "explanation": "Jika calon tunggal tidak mendapat suara mayoritas (kalah dari kotak kosong/pilihan tidak setuju), maka dilakukan penjaringan ulang calon untuk pemilihan periode berikutnya."
+  },
+  {
+    "id": 80,
+    "question": "Analisis HOTS: Siapa yang bertanggung jawab melakukan pemantauan dan evaluasi atas penggunaan Dana Konservasi?",
+    "options": ["Hanya Kepala Desa", "Menteri Keuangan", "Menteri, Gubernur/Bupati, dan pimpinan BLU", "Masyarakat dunia", "Hanya BPD"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 140 menyebutkan pemantauan dilakukan oleh menteri, kepala daerah (Gubernur/Bupati), pimpinan BLU, dan/atau wali amanat."
+  },
+  {
+    "id": 81,
+    "question": "Besaran penghasilan tetap Perangkat Desa lainnya paling sedikit setara...",
+    "options": ["50% Gaji PNS Gol II/a", "80% Gaji PNS Gol II/a", "100% Gaji PNS Gol II/a", "120% Gaji PNS Gol II/a", "Gaji Minimum Provinsi"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 89 ayat (2) huruf c menyatakan penghasilan tetap perangkat desa lainnya paling sedikit setara 100% gaji pokok PNS golongan ruang II/a."
+  },
+  {
+    "id": 82,
+    "question": "Musyawarah Desa bersifat strategis untuk membahas hal berikut, KECUALI...",
+    "options": ["Penataan Desa", "Pembentukan BUM Desa", "Rencana investasi Desa", "Pembelian alat tulis kantor harian", "Kerja sama Desa"],
+    "correctAnswer": 3,
+    "explanation": "Musyawarah Desa membahas hal strategis, sedangkan kebutuhan operasional harian seperti ATK bukan ranah musyawarah strategis BPD dan masyarakat."
+  },
+  {
+    "id": 83,
+    "question": "Masa kerja panitia pemilihan Kepala Desa berakhir setelah...",
+    "options": ["Pemungutan suara selesai", "Penetapan calon terpilih", "Pelantikan Kepala Desa", "30 Hari setelah pemilihan", "Masa jabatan Kades berakhir"],
+    "correctAnswer": 2,
+    "explanation": "Tugas panitia pemilihan biasanya berakhir sampai dengan proses pelantikan Kepala Desa terpilih dilakukan."
+  },
+  {
+    "id": 84,
+    "question": "Bagian dari hasil pajak daerah kabupaten yang dialokasikan ke desa merupakan hasil pajak dikurangi...",
+    "options": ["Biaya cetak kwitansi", "Biaya pemungutan (insentif pemungutan)", "Gaji Bupati", "Biaya perjalanan dinas", "Hutang daerah"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 109 ayat (2) menyebutkan bagian pajak merupakan realisasi penerimaan pajak dikurangi dengan insentif pemungutan."
+  },
+  {
+    "id": 85,
+    "question": "Analisis HOTS: Mengapa Dana Desa disebut sebagai bagian dari 'Transfer ke Daerah'?",
+    "options": ["Karena dikelola oleh Gubernur", "Karena bersumber dari APBN yang disalurkan melalui mekanisme transfer daerah", "Karena tujuannya untuk membangun daerah kota", "Karena merupakan pinjaman dari bank daerah", "Agar mudah dipotong oleh Bupati"],
+    "correctAnswer": 1,
+    "explanation": "Dana Desa masuk kategori Transfer ke Daerah karena merupakan bagian dari belanja APBN pusat yang dialokasikan ke desa melalui mekanisme transfer keuangan negara ke daerah dan desa."
+  },
+  {
+    "id": 86,
+    "question": "Pemerintah Desa terdiri dari...",
+    "options": ["Kepala Desa dan BPD", "Kepala Desa dan Perangkat Desa", "Kepala Desa dan Tokoh Masyarakat", "BPD dan LKD", "Kepala Desa saja"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 1 angka 3 mendefinisikan Pemerintah Desa terdiri atas kepala Desa dibantu perangkat Desa."
+  },
+  {
+    "id": 87,
+    "question": "Salah satu syarat pembentukan desa adalah adanya wilayah yang memiliki...",
+    "options": ["Garis pantai", "Batas wilayah yang jelas", "Hutan lindung", "Tambang emas", "Pusat perbelanjaan"],
+    "correctAnswer": 1,
+    "explanation": "Berdasarkan definisi Desa, batas wilayah merupakan unsur mutlak yang menentukan kewenangan pengaturan masyarakat."
+  },
+  {
+    "id": 88,
+    "question": "Evaluasi terhadap kebijakan perencanaan Pembangunan Desa dilakukan oleh...",
+    "options": ["Menteri", "Bupati", "Kepala Desa", "Camat", "Masyarakat melalui media sosial"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 149 ayat (1) menyatakan Kepala Desa melakukan pengendalian dan evaluasi terhadap perencanaan Pembangunan Desa lingkup Desa."
+  },
+  {
+    "id": 89,
+    "question": "Pembangunan Kawasan Perdesaan yang berskala lokal Desa ditugaskan pelaksanaannya kepada...",
+    "options": ["Kontraktor Nasional", "Dinas PMD Kabupaten", "Desa", "Camat", "Pihak ketiga luar negeri"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 154 ayat (2) menyatakan Pembangunan Kawasan Perdesaan skala lokal Desa ditugaskan pelaksanaannya kepada Desa."
+  },
+  {
+    "id": 90,
+    "question": "Analisis HOTS: Apa konsekuensi jika hasil evaluasi menyatakan Rancangan Peraturan Desa APB Desa bertentangan dengan kepentingan umum?",
+    "options": ["Tetap boleh diundangkan", "Bupati membatalkan pasal yang bertentangan", "Kepala Desa harus merevisi dalam waktu tertentu", "APB Desa langsung tidak berlaku selamanya", "Kepala Desa diberhentikan"],
+    "correctAnswer": 2,
+    "explanation": "Jika bertentangan, Bupati akan memberikan rekomendasi perbaikan dan Kepala Desa bersama BPD harus melakukan revisi sesuai hasil evaluasi tersebut."
+  },
+  {
+    "id": 91,
+    "question": "Lain-lain pendapatan Desa yang sah antara lain berasal dari...",
+    "options": ["Pungutan liar", "Hasil kerja sama dengan pihak ketiga", "Penjualan tanah desa tanpa prosedur", "Pinjaman pribadi kepala desa", "Sumbangan wajib bulanan warga"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 118 menyebutkan hasil kerja sama dengan pihak ketiga merupakan sumber pendapatan desa yang sah."
+  },
+  {
+    "id": 92,
+    "question": "Pengaturan lebih lanjut mengenai Tunjangan Purnatugas BPD diatur dalam...",
+    "options": ["Peraturan Menteri", "Peraturan Gubernur", "Peraturan Bupati/Wali Kota", "Peraturan Desa", "Keputusan Camat"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 87 ayat (2) menyatakan ketentuan lebih lanjut mengenai Tunjangan Purnatugas BPD diatur dalam Peraturan Bupati/Wali Kota."
+  },
+  {
+    "id": 93,
+    "question": "Kawasan perdesaan memiliki kegiatan utama berupa...",
+    "options": ["Industri manufaktur", "Perkantoran", "Pertanian", "Pusat perbelanjaan", "Pertambangan minyak laut dalam"],
+    "correctAnswer": 2,
+    "explanation": "Pasal 1 angka 28 menyatakan kawasan perdesaan mempunyai kegiatan utama pertanian."
+  },
+  {
+    "id": 94,
+    "question": "Peningkatan kompetensi Pemerintah Desa dilaksanakan oleh...",
+    "options": ["Hanya Pemerintah Pusat", "Hanya Pemerintah Provinsi", "Pemerintah dan Pemerintah Daerah", "Hanya BPD", "Hanya Pihak Swasta"],
+    "correctAnswer": 2,
+    "explanation": "Pemerintah (Pusat) dan Pemerintah Daerah (Provinsi/Kabupaten) bersinergi dalam melaksanakan peningkatan kapasitas aparatur desa."
+  },
+  {
+    "id": 95,
+    "question": "Analisis HOTS: Bagaimana prinsip pengelolaan Aset Desa menurut PP ini?",
+    "options": ["Boleh dijual kapan saja untuk menutupi hutang desa", "Dikelola secara mandiri, transparan, partisipatif, dan akuntabel", "Hanya boleh digunakan oleh perangkat desa", "Milik pribadi Kepala Desa yang menjabat", "Harus diserahkan kepada camat"],
+    "correctAnswer": 1,
+    "explanation": "Prinsip dasar tata kelola aset maupun keuangan desa adalah mandiri, transparan, partisipatif, akuntabel, dan berkelanjutan."
+  },
+  {
+    "id": 96,
+    "question": "Perangkat Desa yang berkedudukan sebagai pelaksana teknis menjalankan tugasnya membantu...",
+    "options": ["Sekretaris Desa", "Kepala Desa", "Ketua BPD", "Camat", "Menteri"],
+    "correctAnswer": 1,
+    "explanation": "Semua perangkat desa (Sekretariat, Pelaksana Teknis, Kewilayahan) membantu tugas Kepala Desa."
+  },
+  {
+    "id": 97,
+    "question": "Jika Kepala Desa diberhentikan sementara, tugasnya dijalankan oleh...",
+    "options": ["Camat", "Ketua BPD", "Sekretaris Desa sebagai Pelaksana Tugas (Plt)", "Pejabat dari kabupaten", "Dibiarkan kosong"],
+    "correctAnswer": 2,
+    "explanation": "Dalam hal Kepala Desa diberhentikan sementara, Sekretaris Desa ditunjuk menjadi Pelaksana Tugas (Plt) Kepala Desa."
+  },
+  {
+    "id": 98,
+    "question": "Penetapan Perda Kabupaten mengenai pembentukan Desa dilakukan paling lama... sejak keputusan Menteri terbit.",
+    "options": ["1 tahun", "2 tahun", "3 tahun", "4 tahun", "5 tahun"],
+    "correctAnswer": 1,
+    "explanation": "Pasal 5 ayat (4) menyatakan wajib ditindaklanjuti paling lama 2 (dua) tahun dengan menetapkan Perda pembentukan Desa."
+  },
+  {
+    "id": 99,
+    "question": "Berikut adalah kriteria Masyarakat Hukum Adat, KECUALI...",
+    "options": ["Memiliki karakteristik khas", "Hidup berkelompok sesuai hukum adatnya", "Memiliki ikatan asal usul leluhur", "Memiliki pusat perbelanjaan modern sendiri", "Terdapat hubungan kuat dengan tanah"],
+    "correctAnswer": 3,
+    "explanation": "Kriteria masyarakat adat meliputi ciri sosial, hukum adat, asal usul, dan wilayah, bukan pusat perbelanjaan modern."
+  },
+  {
+    "id": 100,
+    "question": "Analisis HOTS: Apa semangat utama diterbitkannya PP No. 16 Tahun 2026 ini menurut bagian Menimbang?",
+    "options": ["Sentralisasi kekuasaan di tangan camat", "Simplifikasi untuk efektivitas dan efisiensi penyelenggaraan pemerintahan desa", "Menghapus otonomi desa", "Meningkatkan pajak warga desa", "Memperumit prosedur penataan desa"],
+    "correctAnswer": 1,
+    "explanation": "Bagian Menimbang menyebutkan rangka simplifikasi untuk efektivitas dan efisiensi serta mengoptimalkan penyelenggaraan Pemerintahan Desa."
+  }
+]
